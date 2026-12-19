@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-agent-task-progress",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "description": "A truthful task progress widget for DSH with classic segments, a unified arcade charge bar, a compact Orbit Dial, fluid sizing, rich appearance controls, and collision-safe layout",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./core": "./core.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "core.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "skill/**",
+    "docs/preview.png",
+    "docs/settings.png",
+    "docs/style-*.png",
+    "docs/orbit-settings.png",
+    "docs/concept-*.png",
+    "docs/style-concepts.md",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/all.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

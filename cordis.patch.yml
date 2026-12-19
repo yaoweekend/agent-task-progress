@@ -1,0 +1,4 @@
+- insert:
+    - id: agent-task-progress
+      name: '@local/dsh-agent-task-progress'
+      config: {}

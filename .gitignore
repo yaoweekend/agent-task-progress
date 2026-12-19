@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Package artifacts and local logs
+*.tgz
+*.log
+npm-debug.log*
+
+# Local caches and temporary build output
+.cache/
+coverage/
+dist/
+*.tmp
+*.temp
+
+# Local environment and editor/OS files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

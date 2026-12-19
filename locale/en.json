@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent task progress",
+    "description": "Shows Agent-reported task progress above the conversation composer in four styles: classic segments, arcade loading, flowing ribbon, or instrument ruler. Theme, accent, size, and style are adjustable. Hover, focus, or tap to inspect active steps, the full tree, and failure or waiting reasons; progress stays in memory only."
+  }
+}
